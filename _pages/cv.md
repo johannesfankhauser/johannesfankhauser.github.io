@@ -97,7 +97,7 @@ nav_order: 2
   <h2 id="experience-heading">Professional Experience</h2>
 
   <div class="cv-entry">
-    <div class="cv-date">From Nov. 2026<br>Upcoming</div>
+    <div class="cv-date">Nov. 2026–present</div>
     <div>
       <h3>Senior Postdoctoral Researcher &amp; Principal Investigator</h3>
       <p class="cv-institution"><a href="https://www.iqoqi-vienna.at/" target="_blank" rel="noopener">Institute for Quantum Optics and Quantum Information (IQOQI Vienna)</a> · Austrian Academy of Sciences</p>

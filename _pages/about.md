@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Postdoctoral researcher in foundations and philosophy of physics
+subtitle: Senior postdoctoral researcher in foundations and philosophy of physics
 
 profile:
   align: right
@@ -27,9 +27,9 @@ latest_posts:
 {% include site-custom-style.html %}
 </div>
 
-I am a postdoctoral researcher specialising in the foundations and philosophy of physics at the [University of Innsbruck](https://www.uibk.ac.at/en/th-physik/qic-group/). I received my PhD from the [University of Oxford](https://www.philosophy-of-physics.ox.ac.uk/), where I worked on the foundations of quantum theory, in particular on questions of [observability, predictability and indeterminacy](https://ora.ox.ac.uk/objects/uuid:e7c59dac-579c-4ecf-b887-3d315060d144).
+I am a senior postdoctoral researcher specialising in the foundations and philosophy of physics at the [Institute for Quantum Optics and Quantum Information (IQOQI Vienna)](https://www.iqoqi-vienna.at/) of the Austrian Academy of Sciences, in the group of [Markus Müller](https://www.iqoqi-vienna.at/research/mueller-group). I am the principal investigator of the FWF ESPRIT project [Unsplitting the World: Rethinking the Subject-Object Divide](https://www.fwf.ac.at/forschungsradar/10.55776/ESP3089726), which started in November 2026.
 
-In November 2026, I will join the [Institute for Quantum Optics and Quantum Information (IQOQI Vienna)](https://www.iqoqi-vienna.at/) of the Austrian Academy of Sciences as a senior postdoctoral researcher in the group of [Markus Müller](https://www.iqoqi-vienna.at/research/mueller-group). I will be the principal investigator of the FWF ESPRIT project [Unsplitting the World: Rethinking the Subject-Object Divide](https://www.fwf.ac.at/forschungsradar/10.55776/ESP3089726).
+Previously, I was a postdoctoral researcher at the [University of Innsbruck](https://www.uibk.ac.at/en/th-physik/qic-group/). I received my PhD from the [University of Oxford](https://www.philosophy-of-physics.ox.ac.uk/), where I worked on the foundations of quantum theory, in particular on questions of [observability, predictability and indeterminacy](https://ora.ox.ac.uk/objects/uuid:e7c59dac-579c-4ecf-b887-3d315060d144).
 
 Prior to my PhD, I obtained a [Master's degree in Philosophy of Physics](https://www.ox.ac.uk/admissions/graduate/courses/mst-philosophy-physics) at Oxford and a Master's degree in Physics at [ETH Zurich](https://www.phys.ethz.ch/), where I did my undergraduate studies in physics.
 
