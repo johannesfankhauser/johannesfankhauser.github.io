@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Senior postdoctoral researcher in foundations and philosophy of physics
+subtitle: Researcher in foundations and philosophy of physics
 
 profile:
   align: right
