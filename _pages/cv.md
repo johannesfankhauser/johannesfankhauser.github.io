@@ -222,6 +222,7 @@ nav_order: 2
   <div class="cv-talk-year">
     <h3>2026</h3>
     <ul>
+      <li><span>December</span> Quantum Foundations Seminar, Perimeter Institute for Theoretical Physics, Waterloo, Canada (online). Talk: <a href="https://pirsa.org/26120011" target="_blank" rel="noopener"><em>The View from Within: What Can Embedded Observers (Not) Learn?</em></a></li>
       <li><span>September</span> Innsbruck-Konstanz-Hannover Meeting on Physics and Philosophy, Obergurgl, Austria. Talk: <em>Interpreting Quantum Learning Models via Stochastic Processes</em>.</li>
       <li><span>May</span> Conceptual Foundations of QFT, Vienna, Austria.</li>
       <li><span>April</span> <a href="https://www.cresci.art" target="_blank" rel="noopener"><em>A Radical Experiment | Between Art and Science</em></a>, Museo delle Arti Carrara, Italy. Invited scientist.</li>
