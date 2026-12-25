@@ -44,7 +44,7 @@ nav_order: 2
   <h2 id="education-heading">Education</h2>
 
   <div class="cv-entry">
-    <div class="cv-date">2018–2023</div>
+    <div class="cv-date">2018–2022</div>
     <div>
       <h3>PhD in Quantum Foundations</h3>
       <p class="cv-institution"><a href="https://www.philosophy.ox.ac.uk/home" target="_blank" rel="noopener">University of Oxford · Faculty of Philosophy</a> · St Edmund Hall</p>
